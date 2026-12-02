@@ -1,0 +1,29 @@
+# MyST configuration for drama docs
+version: 1
+project:
+  title: 量潮创始人短剧
+  description: 量潮创始人短剧制作
+  keywords:
+    - 量潮科技
+    - 短剧
+  authors:
+    - name: 量潮科技
+  github: https://github.com/quanttide/quanttide-founder
+  license: Proprietary
+  exclude:
+    - CHANGELOG.md
+    - ROADMAP.md
+    - .quanttide/**
+  exports:
+    - id: drama-pdf
+      format: pdf
+      template: plain_latex_book
+      output: ./_build/exports/drama.pdf
+      latex:
+        engine: xelatex
+  toc:
+    - file: README.md
+site:
+  template: book-theme
+  options:
+    folders: false
